@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">appfiction-utils</string>
+    <string name="loading_ad_message">Loading ad… please wait</string>
+</resources>
